@@ -1,0 +1,12 @@
+# Pinned to versions confirmed working together on Colab T4 for this project.
+# Newer trl (>=0.16) renames/removes SFTConfig's max_seq_length, which breaks
+# the original SFTTrainer-based approach -- see README "API compatibility issue".
+transformers==4.36.0
+accelerate==0.25.0
+peft==0.7.1
+bitsandbytes==0.41.3
+trl==0.8.6
+datasets
+gradio
+matplotlib
+huggingface_hub

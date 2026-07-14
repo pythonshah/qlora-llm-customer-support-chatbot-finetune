@@ -1,0 +1,14 @@
+# Model / training artifacts (large, don't belong in git history)
+lora_adapter/
+results/checkpoint*/
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Colab / env
+.env
+*.log
